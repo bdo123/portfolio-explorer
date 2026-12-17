@@ -1,1 +1,67 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="style.css">
+        
+        <title>
+            Explore Portfolio | Portfolio Explorer
+        </title>
+        
+        <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+        <script src="portfolio.js" defer></script>
+    </head>
+    
+    <body>
+        <header>
+            <h1>
+                Explore Your Portfolio
+            </h1>
+            
+            <nav>
+                <a href="Customers.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="portfolio.html">Explore Portfolio</a>
+            </nav>
+        </header>
+        
+        <main>
 
+            <h2>
+                Available Investments
+            </h2>
+            
+            <p>Select investments to include in your portfolio.</p>
+            
+            <section id="asset-list">
+                <p>Loading investments...</p>
+            </section>
+            
+            <h2>Portfolio Allocation</h2>
+            
+            <p>
+                Explore how investments can be distributed across a portfolio.
+            </p>
+            
+            <button id="optimize-button" type="button">
+                Optimize Portfolio
+            </button>
+            
+            <button id="save-button" type="button">
+                Save Portfolio
+            </button>
+            
+            <section id="optimization-results">
+                <p>Your optimization results will appear here.</p>
+            </section>
+            
+            <h2>Portfolio Allocation Chart</h2>
+            
+            <canvas id="allocation-chart"></canvas>
+
+        </main>
+        
+        <footer>
+            <p>Portfolio Explorer | For educational purposes only.</p>
+        </footer>
+    </body>
+</html>
