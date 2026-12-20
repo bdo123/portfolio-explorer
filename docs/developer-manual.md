@@ -1,6 +1,7 @@
 **Portfolio Explorer Developer Manual**
 
 **1. Project Overview**
+
 Portfolio Explorer is a web application that helps beginners learn about investment portfolios and diversification. 
 Users can explore investments, view portfolio allocations, calculate suggested investment weights, and save portfolios.
 
