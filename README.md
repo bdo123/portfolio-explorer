@@ -10,3 +10,7 @@ The application is for educational purposes only and does not provide personal f
 
 Portfolio Explorer is designed to work on modern versions of Google Chrome, Microsoft Edge, Mozilla Firefox, and Apple Safari. 
 It can also be opened on mobile devices through a web browser. It is not a native iOS or Android application.
+
+**Developer Manual**
+
+For installation instructions, application details, database information, API endpoints, and testing instructions, see the [Developer Manual](docs/developer-manual.md).
