@@ -12,5 +12,40 @@ The application also uses an external Portfolio Optimizer API to calculate sugge
 
 Developers must install Node.js and npm before setting up the application. These tools are needed to install the project dependencies and run the server.
 
+Follow these steps to set up the application:
 
+Download or clone the project from GitHub.
 
+Open the project folder in Visual Studio Code.
+
+Open a terminal in the project folder.
+
+Run npm install to install the required dependencies.
+
+Create a .env file in the main project folder.
+
+Add the required Supabase environment variables.
+
+Make sure the Supabase database and required tables are available.
+
+Do not upload the .env file to GitHub because it contains private information.
+
+**3. Running the Application**
+
+To start the application, open a terminal in the project folder and run:
+
+node index.js
+
+The server runs on port 3000. Open a browser and visit http://localhost:3000 to access the application.
+
+To stop the server, press Ctrl + C in the terminal.
+
+**4. Application Pages**
+
+Portfolio Explorer has three main pages.
+
+- Home: Displays the available investment options.
+
+- About: Explains the purpose of Portfolio Explorer.
+
+- Explore Portfolio: Allows users to select investments, view portfolio information, calculate suggested investment weights, and save portfolios.
