@@ -14,21 +14,21 @@ Developers must install Node.js and npm before setting up the application. These
 
 Follow these steps to set up the application:
 
-Download or clone the project from GitHub.
+- Download or clone the project from GitHub.
 
-Open the project folder in Visual Studio Code.
+- Open the project folder in Visual Studio Code.
 
-Open a terminal in the project folder.
+- Open a terminal in the project folder.
 
-Run npm install to install the required dependencies.
+- Run npm install to install the required dependencies.
 
-Create a .env file in the main project folder.
+- Create a .env file in the main project folder.
 
-Add the required Supabase environment variables.
+- Add the required Supabase environment variables.
 
-Make sure the Supabase database and required tables are available.
+- Make sure the Supabase database and required tables are available.
 
-Do not upload the .env file to GitHub because it contains private information.
+- Do not upload the .env file to GitHub.
 
 **3. Running the Application**
 
