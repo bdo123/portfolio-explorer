@@ -49,3 +49,25 @@ Portfolio Explorer has three main pages.
 - About: Explains the purpose of Portfolio Explorer.
 
 - Explore Portfolio: Allows users to select investments, view portfolio information, calculate suggested investment weights, and save portfolios.
+
+**5. Database**
+
+The application uses Supabase to store investment and portfolio information.
+
+The sample_assets table stores investment names, symbols, types, and descriptions. The saved_portfolios table stores portfolios saved by users.
+
+Developers should review the existing database tables before making changes.
+
+**6. API Documentation**
+
+The backend uses Express to handle requests from the frontend.
+
+| Method | Endpoint     | Description |
+| ------ | ------------ | ----------- |
+| GET    | `/customers` | Retrieves the available investments from the database. |
+| POST   | `/portfolio` | Saves a portfolio to the database. |
+| POST   | `/optimize`  | Sends investment information to the Portfolio Optimizer API and returns suggested investment weights. |
+
+The /optimize endpoint requires investment symbols in its request. The backend sends this information to the external API and returns the results.
+
+Developers can review index.js and public/portfolio.js to see how these requests work.
