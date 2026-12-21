@@ -71,3 +71,25 @@ The backend uses Express to handle requests from the frontend.
 The /optimize endpoint requires investment symbols in its request. The backend sends this information to the external API and returns the results.
 
 Developers can review index.js and public/portfolio.js to see how these requests work.
+
+**7. Testing**
+
+The project uses the built-in Node.js test runner.
+
+To run the tests, open a terminal in the project folder and enter:
+
+npm test
+
+The project has five tests. They check whether the three application pages load successfully and whether invalid portfolio requests are rejected.
+
+**8. Known Bugs and Future Improvements**
+
+The application has not been deployed online yet. It currently runs on a local server.
+
+Future developers can improve the application by adding more investment options, improving the mobile layout, and adding more tests. They can also improve error messages when database or API requests fail.
+
+Another possible improvement is deploying the application using a hosting service such as Vercel.
+
+**9. JavaScript Libraries**
+
+The application uses Chart.js to display portfolio information through charts. It also uses Swiper.js to create the image carousel on the About page.
